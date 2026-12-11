@@ -760,13 +760,13 @@ header{
   position: absolute; bottom: 0px; left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  color: rgba(255, 255, 255, 0.2); font-size: 80px; z-index: 1;
+  color: rgba(255, 255, 255, 0.6); font-size: 80px; z-index: 1;
   letter-spacing: 0.1;
   text-align: center; margin: 0 auto;
   transition: 0.5s;
 }
 
-.profile .idea:hover{color: rgba(255, 255, 255, 0.5); }
+.profile .idea:hover{color: rgba(255, 255, 255, 0.75); }
 
 .profile .idea>.idea-break{display: none;}
 
@@ -1404,7 +1404,7 @@ figure .modal{
 /* 반응형 -------------------------------------------------*/
 
 @media (max-width: 1020px){
-  .profile>div>.idea{font-size: 60px;}
+  .profile>div>.idea{font-size: 40px;}
   .profile .idea>.idea-break{display: block;}
 }
 
